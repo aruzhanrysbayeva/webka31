@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <style>
+        *{
+            margin:0;
+        }
+        header{
+            background-color: rgb(73, 16, 53);
+            color: rgb(255, 255, 255);
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+        }
+        nav ul{
+            gap:10px;
+            display: flex;
+            list-style: none;
+        }
+        nav a{
+            color: white;
+        }
+        .logo{
+            font-size: 1.5em;
+            padding: 10px;
+            font-family:cursive;
+        }
+        main{
+            margin: 20px;
+            background-color: rgb(151, 76, 136);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap:20px;
+            padding: 20px 10px;
+            
+        }
+        .Projects {
+            display: grid;
+            gap:10px
+
+        }
+        .card{
+            background-color: rgb(202, 124, 175);
+            border-radius: 8px;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+
+        }
+        .card h3{
+            margin: auto;
+        }
+        .card p{
+            margin: auto;
+        }
+        .card button{
+            border-radius: 8px;
+            background-color: rgb(189, 118, 193);
+            cursor: pointer;
+        }
+        .sidebar{
+            background-color: rgb(202, 124, 175);
+            padding: 10px;
+        }
+        .sidebar p{
+            font-size: 1.5em;
+            text-align: center;
+        }
+        .sidebar h3{
+            font-size: 2em;
+            text-align: center;
+        }
+        footer {
+            margin-top: 190px;
+            background-color: rgb(73, 16, 53);
+            color: white;
+            text-align: center;
+            padding: 1rem;
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">MyPortfolio!</div>
+            <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="Projects">
+            <div class="card">
+                <h3>Project 1</h3>
+                <p> My first website project.<br> Using HTML language.</p>
+                <button type="button">View</button>
+            </div>
+            <div class="card">
+                <h3>Project 2</h3>
+                <p> My second website project.<br> Using HTML language and CSS.</p>
+                <button type="button">View</button>
+            </div>
+            <div class="card">
+                <h3>Project 3</h3>
+                <p> My third website project.<br> Using HTML language and CSS.</p>
+                <button type="button">View</button>
+            </div>
+        </div>
+        <sidebar class="sidebar">
+            <h3>Info about me:</h3>
+            <p>This is info about me. I am second year student in aitu. <br> I hate java and algorithms. <br> Contact me via button in the navigation bar.</p>
+        </sidebar>
+    </main>
+    <footer>2025. My Portfolio. Astana, Kazakhstan. </footer>
+    
+</body>
+</html>
